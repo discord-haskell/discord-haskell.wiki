@@ -1,0 +1,68 @@
+I haven't tested any of these, so please let me know in an issue if they're misleading or don't work.
+
+### Cabal - Hackage
+
+discord-haskell is on hosted on hackage at https://hackage.haskell.org/package/discord-haskell
+
+Use the latest version in your cabal file:
+
+```cabal
+cabal-version:       2.0
+name:                dostuff2
+
+library
+  hs-source-dirs:      src
+  default-language:    Haskell2010
+  -- extensions:  
+  build-depends:
+                       base >=4 && <5
+                     , discord-haskell == <latest version>
+
+```
+
+
+### Stack - Cabal
+
+In `stack.yaml`
+```yaml
+resolver: lts-12.10
+```
+
+In `project.cabal`
+
+```cabal
+cabal-version:       2.0
+name:                dostuff2
+
+library
+  hs-source-dirs:      src
+  default-language:    Haskell2010
+  build-depends:
+                       base >=4 && <5
+                     , discord-haskell == <latest version>
+```
+
+### Stack - GitHub
+
+In `stack.yaml`
+```yaml
+resolver: lts-12.10
+extra-deps:
+- git: git@github.com:aquarial/discord-haskell.git
+  commit: <most recent commit>
+  extra-dep: true
+```
+
+In `project.cabal`
+
+```cabal
+cabal-version:       2.0
+name:                dostuff2
+
+library
+  hs-source-dirs:      src
+  default-language:    Haskell2010
+  build-depends:
+                       base >=4 && <5
+                     , discord-haskell
+```
