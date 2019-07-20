@@ -25,7 +25,7 @@ library
 ```
 
 
-### Stack - Cabal
+### Stack - Hackage
 
 In `stack.yaml`
 ```yaml
