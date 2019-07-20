@@ -28,3 +28,6 @@ can be a bit finicky.
 
 For example `:thumbsup::skin-tone-3:` is `"👍\127997"`. 
 A custom emoji will look like `<name:id_number>` or `name:id_number`.
+
+See https://github.com/aquarial/discord-haskell/blob/master/examples/rest.hs
+ for a `CreateReaction` request in use.
