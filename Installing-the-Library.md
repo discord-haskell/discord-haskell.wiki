@@ -1,4 +1,8 @@
+### Disclaimer
+
 I haven't tested any of these, so please let me know in an issue if they're misleading or don't work.
+
+Also open an issue if the dependencies are too strictly bound and you think I should loosen them.
 
 ### Cabal - Hackage
 
