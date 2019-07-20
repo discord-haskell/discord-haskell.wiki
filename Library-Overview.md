@@ -1,10 +1,10 @@
-`runDiscord` is your entry point
+### Major functions
 
 ```haskell
-~> :i runDiscord 
+~> :info runDiscord 
 runDiscord :: RunDiscordOpts -> IO ()
 
-~> :i RunDiscordOpts 
+~> :info RunDiscordOpts 
 data RunDiscordOpts = RunDiscordOpts
     { discordToken :: T.Text
     , discordOnStart :: DiscordHandle -> IO ()
@@ -13,9 +13,18 @@ data RunDiscordOpts = RunDiscordOpts
     , discordOnLog :: Text -> IO ()
     }
 
- ~> :i DiscordHandle 
+ ~> :info DiscordHandle 
 data DiscordHandle = DiscordHandle 
     { --[[ Some internal data that you normally won't use ]]
     }
 
 ```
+
+### Emoji
+
+To get the format to use for Emoji, type `\:emoji:` into
+a discord chat. You should copy-paste that into the request. This
+can be a bit finicky. 
+
+For example `:thumbsup::skin-tone-3:` is `"👍\127997"`. 
+A custom emoji will look like `<name:id_number>` or `name:id_number`.
