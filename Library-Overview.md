@@ -20,6 +20,15 @@ data DiscordHandle = DiscordHandle
 
 ```
 
+### Debugging
+
+If something goes wrong with the library please open an issue. It is helpful,
+but not always necessary, to attach a log of what's going on when the library
+crashes.
+
+Assign a handler to the `discordOnLog :: Text -> IO ()` to print info as it happens.
+Remember to remove sensitive information before posting.
+
 ### Emoji
 
 To get the format to use for Emoji, type `\:emoji:` into
