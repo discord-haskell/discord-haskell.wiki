@@ -11,7 +11,7 @@ import Discord
 
 -- | Replies "pong" to every message that starts with "ping"
 pingpongExample :: IO ()
-pingpongExample = runDiscord $ def { discordToken = "Bot ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ"
+pingpongExample = runDiscord $ def { discordToken = "Bot ZZZZZZZZ"
                                    , discordOnEvent = eventHandler }
 
 eventHandler :: DiscordHandle -> Event -> IO ()
