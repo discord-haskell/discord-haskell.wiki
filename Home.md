@@ -1,7 +1,7 @@
 ### discord-haskell
 
 ```haskell
-{-# LANGUAGE OverloadedStrings #-}  -- allows "string literals" to be Text
+{-# LANGUAGE OverloadedStrings #-}
 
 import Control.Monad (when, void)
 import Data.Default (def)
@@ -16,9 +16,9 @@ pingpongExample = runDiscord $ def { discordToken = "Bot ZZZZZZZZ"
 
 eventHandler :: DiscordHandle -> Event -> IO ()
 eventHandler dis event = case event of
-      MessageCreate m -> when (not (fromBot m) && isPing (messageText m)) $ do
-        void $ restCall dis (CreateMessage (messageChannel m) "Pong!")
-      _ -> pure ()
+  MessageCreate m -> when (not (fromBot m) && isPing (messageText m)) $ do
+    void $ restCall dis (CreateMessage (messageChannel m) "Pong!")
+  _ -> pure ()
 
 fromBot :: Message -> Bool
 fromBot m = userIsBot (messageAuthor m)
