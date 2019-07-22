@@ -2,7 +2,9 @@
 
 ```haskell
 ~> :info runDiscord 
-runDiscord :: RunDiscordOpts -> IO ()
+runDiscord :: RunDiscordOpts -> IO T.Text
+
+{- The text is a user facing error. Please print it / mail it / read it -}
 
 ~> :info RunDiscordOpts 
 data RunDiscordOpts = RunDiscordOpts
@@ -11,12 +13,22 @@ data RunDiscordOpts = RunDiscordOpts
     , discordOnEnd :: IO ()
     , discordOnEvent :: DiscordHandle -> Event -> IO ()
     , discordOnLog :: Text -> IO ()
+    , discordForkThreadForEvents :: Bool
     }
+
+{- Event handlers and Options for the program
+
+  An exception in discordOnStart exits the program immediatly
+  An exception in discordOnEvent continues loop
+
+-}
 
  ~> :info DiscordHandle 
 data DiscordHandle = DiscordHandle 
     { --[[ Some internal data that you normally won't use ]]
     }
+
+{- Import Discord.Handle to view the insides -}
 
 ```
 
