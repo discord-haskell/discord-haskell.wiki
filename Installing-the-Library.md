@@ -29,21 +29,27 @@ library
 
 In `stack.yaml`
 ```yaml
-resolver: lts-12.10
+resolver: lts-13.29
+
+extra-deps:
+- discord-haskell-1.0.0
+- emoji-0.1.0.2
 ```
 
 In `project.cabal`
 
 ```cabal
 cabal-version:       2.0
-name:                dostuff2
+name:                haskell-bot
+version:             0.0.1
 
-library
-  hs-source-dirs:      src
+executable haskell-bot
+  main-is:             src/Main.hs
   default-language:    Haskell2010
-  build-depends:
-                       base >=4 && <5
-                     , discord-haskell == <latest version>
+  ghc-options:         -threaded
+  build-depends:       base
+                     , text
+                     , discord-haskell
 ```
 
 ### Stack - GitHub
