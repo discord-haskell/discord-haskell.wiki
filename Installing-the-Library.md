@@ -1,4 +1,4 @@
-### Status
+## Status
 
 These should work. If they don't, open an issue.
 Also open an issue if the dependencies are too strictly bound and you think I should loosen them.
@@ -8,7 +8,7 @@ but not on stackage
 
 Choose your style of installing.
 
-### Stack - Hackage
+## Stack - Hackage
 
 In `stack.yaml`
 ```yaml
