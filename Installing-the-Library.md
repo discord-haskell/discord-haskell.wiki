@@ -68,7 +68,7 @@ executable haskell-bot
 
 ## Cabal - Hackage
 
-Use the latest version in your cabal file:
+In `project.cabal`
 
 ```cabal
 cabal-version:       2.0
