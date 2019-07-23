@@ -36,7 +36,7 @@ executable haskell-bot
                      , discord-haskell
 ```
 
-### Stack - GitHub
+## Stack - GitHub
 
 In `stack.yaml`
 ```yaml
@@ -66,7 +66,7 @@ executable haskell-bot
 ```
 
 
-### Cabal - Hackage
+## Cabal - Hackage
 
 Use the latest version in your cabal file:
 
