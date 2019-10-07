@@ -1,10 +1,10 @@
 ## Status
 
-These should work. If they don't, open an issue.
-Also open an issue if the dependencies are too strictly bound and you think I should loosen them.
+These should work. If they don't, feel free to edit these pages!
+Please open an issue if the dependencies are too strictly bound and you think I should loosen them.
 
 discord-haskell is on hosted on hackage at https://hackage.haskell.org/package/discord-haskell, 
-but not on stackage
+but not on stackage because the library needs to evolve with the discord API. Just because an old stackage version would compile doesn't mean it would work with the server. Long term support is not the intended use-case for discord-haskell.
 
 Choose your style of installing.
 
@@ -15,7 +15,7 @@ In `stack.yaml`
 resolver: lts-13.29
 
 extra-deps:
-- discord-haskell-1.0.0
+- discord-haskell-1.1.3
 - emoji-0.1.0.2
 ```
 
@@ -44,7 +44,7 @@ resolver: lts-13.29
 
 extra-deps:
 - git: git@github.com:aquarial/discord-haskell.git
-  commit: 0eb8aee42dd426a125e68e12eb8876da1e19f7d8
+  commit: 91bea0b8ca286b11dec726d353cc2de3f4f64111
 - emoji-0.1.0.2
 ```
 
@@ -82,7 +82,7 @@ executable haskell-bot
   ghc-options:         -threaded
   build-depends:       base
                      , text
-                     , discord-haskell == 1.0.0
+                     , discord-haskell == 1.1.3
 ```
 
 
