@@ -15,7 +15,8 @@ In `stack.yaml`
 resolver: lts-13.29
 
 extra-deps:
-- discord-haskell-1.2.0    # check hackage to get the most recent available version
+- discord-haskell-1.2.0   
+      # check hackage to get the most recent available version
 - emoji-0.1.0.2
 ```
 
@@ -44,7 +45,8 @@ resolver: lts-13.29
 
 extra-deps:
 - git: git@github.com:aquarial/discord-haskell.git
-  commit: 91bea0b8ca286b11dec726d353cc2de3f4f64111    #  check github for the most recent available version
+  commit: 91bea0b8ca286b11dec726d353cc2de3f4f64111  
+   #  check github for the most recent available commit hash
 - emoji-0.1.0.2
 ```
 
@@ -82,7 +84,8 @@ executable haskell-bot
   ghc-options:         -threaded
   build-depends:       base
                      , text
-                     , discord-haskell == 1.2.0   # check hackage for most recent available version
+                     , discord-haskell == 1.2.0   
+         --  check hackage for most recent available version
 ```
 
 
