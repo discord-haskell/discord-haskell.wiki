@@ -1,6 +1,6 @@
 ## Status
 
-These should work. If they don't, feel free to edit these pages!
+These will likely use outdated versions, but I'll try to keep them working. If they don't, feel free to edit these pages!
 Please open an issue if the dependencies are too strictly bound and you think I should loosen them.
 
 discord-haskell is on hosted on hackage at https://hackage.haskell.org/package/discord-haskell, 
