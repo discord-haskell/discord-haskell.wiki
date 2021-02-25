@@ -46,7 +46,8 @@ resolver: lts-16.20
 extra-deps:
 - git: git@github.com:aquarial/discord-haskell.git
   commit: 91bea0b8ca286b11dec726d353cc2de3f4f64111  
-   #  use the most recent available commit hash: https://github.com/aquarial/discord-haskell/commits/master
+   #  use the most recent available commit hash: 
+   #  https://github.com/aquarial/discord-haskell/commits/master
 - emoji-0.1.0.2
 ```
 
@@ -85,7 +86,8 @@ executable haskell-bot
   build-depends:       base
                      , text
                      , discord-haskell == 1.8.0   
-         --  check hackage for most recent available version: https://hackage.haskell.org/package/discord-haskell
+         --  check hackage for most recent available version: 
+         --   https://hackage.haskell.org/package/discord-haskell
 ```
 
 
